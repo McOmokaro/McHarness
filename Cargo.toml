@@ -27,6 +27,8 @@ members = [
     "crates/mch-trade",
     "crates/mch-hack",
     "crates/mch-tui",
+    "crates/mch-leadgen",
+    "crates/mch-content",
 ]
 default-members = [
     "crates/mch-scope",

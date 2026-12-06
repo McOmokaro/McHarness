@@ -1,0 +1,27 @@
+[package]
+name = "mch-content"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "McHarness Content Engine — yt-dlp wrapper, transcript extraction, viral clip detection"
+
+[dependencies]
+# Workspace dependencies
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+reqwest.workspace = true
+tracing.workspace = true
+async-trait.workspace = true
+anyhow.workspace = true
+schemars.workspace = true
+uuid.workspace = true
+futures.workspace = true
+rand.workspace = true
+chrono.workspace = true
+tokio-stream.workspace = true
+
+# External dependencies
+# ffmpeg-next = "9.1"  # Requires system ffmpeg dev libraries
+serde_yaml = "0.9"

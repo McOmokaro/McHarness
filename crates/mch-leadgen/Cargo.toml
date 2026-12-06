@@ -1,0 +1,28 @@
+[package]
+name = "mch-leadgen"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "McHarness Lead Generation Agent — autonomous lead discovery, scoring, and export"
+
+[dependencies]
+mch-brain = { path = "../mch-brain" }
+mch-kali = { path = "../mch-kali" }
+mch-scope = { path = "../mch-scope" }
+mch-gate = { path = "../mch-gate" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+reqwest = { workspace = true, features = ["json", "rustls-tls", "stream"] }
+tracing.workspace = true
+async-trait.workspace = true
+anyhow.workspace = true
+schemars.workspace = true
+uuid.workspace = true
+futures.workspace = true
+chrono = { workspace = true, features = ["serde"] }
+regex = { workspace = true }
+csv = "1.3"
+google-sheets4 = { version = "1", features = ["default"] }
+googleapis = "0.0"

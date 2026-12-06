@@ -21,6 +21,8 @@ mch-mcp = { path = "../mch-mcp" }
 mch-comms = { path = "../mch-comms" }
 mch-trade = { path = "../mch-trade" }
 mch-hack = { path = "../mch-hack" }
+mch-leadgen = { path = "../mch-leadgen" }
+mch-content = { path = "../mch-content" }
 mch-cyber = { path = "../mch-cyber" }
 mch-brain = { path = "../mch-brain" }
 serde.workspace = true
